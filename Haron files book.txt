@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Haron S Construction | Civil Engineering Experts</title>
+<meta name="description" content="Professional construction, design, and consulting services by Haron S. Trusted civil engineer with decades of experience.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  background: rgba(15,23,42,0.95);
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.9)), url('your-photo.jpg') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 55px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.btn {
+  background: #38bdf8;
+  padding: 14px 30px;
+  text-decoration: none;
+  color: black;
+  border-radius: 6px;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  color: #38bdf8;
+}
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  text-align: center;
+}
+
+.testimonials p {
+  font-style: italic;
+}
+
+/* CONTACT FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <h3>Haron S</h3>
+  <div>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>Elite <span>Engineering & Construction</span></h1>
+    <p>Precision. Strength. Trust.</p>
+    <a href="#contact" class="btn">Start Your Project</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Haron S is a highly experienced civil engineer with decades of hands-on expertise in construction,
+    design, and consulting. Known for delivering strong, reliable structures and trusted solutions.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="card"><h3>Construction</h3><p>Complete building solutions.</p></div>
+    <div class="card"><h3>Design</h3><p>Efficient and safe structures.</p></div>
+    <div class="card"><h3>Consulting</h3><p>Expert guidance.</p></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <h2>Client Feedback</h2>
+  <p>"Outstanding work and professionalism!"</p>
+  <p>"Reliable and highly skilled engineer."</p>
+</section>
+
+<!-- MAP -->
+<section>
+  <h2>Location</h2>
+  <iframe src="https://maps.google.com/maps?q=Texas&t=&z=10&ie=UTF8&iwloc=&output=embed"
+    width="100%" height="300" style="border:0;"></iframe>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button class="btn">Send Message</button>
+  </form>
+
+  <p>Email: Teeteetech9@gmail.com</p>
+  <p>Phone: 832-942-8513</p>
+</section>
+
+<footer>
+  © 2026 Haron S Construction Company | All Rights Reserved
+</footer>
+
+</body>
+</html>
